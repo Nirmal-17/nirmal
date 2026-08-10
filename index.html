@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nirmal Dahal portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Nirmal's Portfolio</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        <div class="menu-toggle" id="menu-toggle">More of ND</div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm Nirmal Dahal</h1>
+            <h3>BSc CSIT Student |Web Developer</h3>
+            <p>I build responsive web applications,websites using <strong>REACT,MySQL,EXPRESSJS,NODEJS,MONGODB</strong></p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section fade-in">
+        <h1>About Me</h1>
+        <p>
+            I am a passionate web developer currently pursuing BSc CSIT.
+            I enjoy building modern, responsive applications and strengthening
+            my backend skills with ASP.NET Core.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section fade-in">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">ASP.NET Core</div>
+            <div class="skill-card">Git</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section fade-in">
+        <h2>Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <p>A simple form application built with asp.net core mvc.</p>
+                <p><strong>Tech:</strong> JS, SQL Server, HTML, CSS</p>
+                <div class="project-links">
+                    <a href="https://github.com/Nirmal-17/Form-" target="_blank" class="btn">Form App</a>
+                    <a href="https://github.com/Nirmal-17/StudentListingApp" target="_blank" class="btn">Student Listing App</a>
+                    <a href="https://github.com/Nirmal-17/CMS" target="_blank" class="btn">Content Management System</a>
+                </div>
+            </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section fade-in">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="form-message"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Nirmal Dahal. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="express.js"></script>
+</body>
+</html>
