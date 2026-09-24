@@ -1,0 +1,23 @@
+{
+  "name": "nirmal-portfolio",
+  "version": "2.0.0",
+  "description": "Bold, responsive portfolio for Nirmal Dahal with a live contact API",
+  "main": "express.js",
+  "scripts": {
+    "start": "node express.js",
+    "dev": "node --watch express.js"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "express",
+    "nodejs"
+  ],
+  "author": "Nirmal Dahal",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "nodemailer": "^10.0.10"
+  }
+}
